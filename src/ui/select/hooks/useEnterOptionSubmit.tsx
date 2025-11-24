@@ -7,6 +7,7 @@ type UseEnterOptionSubmit = {
 	optionRef: React.RefObject<HTMLLIElement>;
 };
 
+// при фокусе и нажатии Enter - выбор опции в выпадающем списке
 export const useEnterOptionSubmit = ({
 	onClick,
 	value,
