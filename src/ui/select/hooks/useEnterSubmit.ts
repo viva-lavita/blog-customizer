@@ -5,6 +5,9 @@ type UseEnterSubmit = {
 	placeholderRef: React.RefObject<HTMLDivElement>;
 };
 
+// При нажатии Enter переключает состояние (булево), через onChange()
+// Пример: [isOpen, setIsOpen] = useState(false);
+//  тогда в onChange передавать setIsOpen)
 export const useEnterSubmit = ({
 	placeholderRef,
 	onChange,
